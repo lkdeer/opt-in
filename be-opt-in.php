@@ -1,14 +1,14 @@
 <?php
 /**
  * Plugin Name: BE Opt-in Compliance
- * Plugin URI: https://github.com/lkdeer/wp-be-optin
+ * Plugin URI: https://github.com/lkdeer/opt-in
  * Description: Cookie Opt-in 合规弹窗、严格第三方资源拦截、同意记录审计与邮件订阅 Opt-in 记录，全部原生 WordPress 实现。
  * Version: 1.0.0
  * Requires at least: 5.9
  * Requires PHP: 7.4
  * Author: BE
  * Text Domain: be-optin
- * Update URI: https://github.com/lkdeer/wp-be-optin
+ * Update URI: https://github.com/lkdeer/opt-in
  */
 
 defined( 'ABSPATH' ) || exit;

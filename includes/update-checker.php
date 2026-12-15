@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
  * 仓库标识，格式：owner/repo。
  */
 function beoptin_update_repo() {
-	$repo = defined( 'BE_OPTIN_UPDATE_REPO' ) ? BE_OPTIN_UPDATE_REPO : 'lkdeer/wp-be-optin';
+	$repo = defined( 'BE_OPTIN_UPDATE_REPO' ) ? BE_OPTIN_UPDATE_REPO : 'lkdeer/opt-in';
 
 	return apply_filters( 'beoptin_update_repo', $repo );
 }
@@ -172,7 +172,7 @@ function beoptin_plugins_api( $result, $action, $args ) {
 add_filter( 'plugins_api', 'beoptin_plugins_api', 10, 3 );
 
 /**
- * GitHub 源码归档解压后目录名通常是 wp-be-optin-1.0.0，
+ * GitHub 源码归档解压后目录名通常是 opt-in-1.0.0，
  * WordPress 插件升级需要目录名保持 be-opt-in，这里统一重命名。
  */
 function beoptin_upgrader_source_selection( $source, $remote_source, $upgrader, $hook_extra ) {
